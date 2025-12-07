@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!--metatextblock-->
+<!-- <CHANGE> Updated title and meta information for Global Glass Uz -->
+<title>Global Glass Uz - изготовление душевых кабинок, дверей, перегородок, дверей купе из каленного стекла на заказ в Ташкенте</title>
+<meta name="description" content="Global Glass Uz - Выполним на заказ качественные душевые кабины, двери, перегородки из закаленного стекла в Ташкенте. Качество и индивидуальный подход гарантированы." />
+<meta name="keywords" content="Душевые кабины в Ташкенте, Двери для душа в Ташкенте, Стеклянные перегородки в Ташкенте, Комплектующие двери в Ташкенте, Закаленное стекло в Ташкенте, Изготовление индивидуальных душевых кабин в Ташкенте, Стеклянные душевые кабины в Ташкенте, Безрамные дв" />
+<meta property="og:url" content="https://globalglassuz.com" />
+<meta property="og:title" content="Global Glass Uz - изготовление душевых кабинок, дверей, перегородок" />
+<meta property="og:description" content="Global Glass Uz - Выполним на заказ качественные душевые кабины, двери, перегородки из закаленного стекла в Ташкенте." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://static.tildacdn.one/tild3839-6633-4334-b734-616163633437/15291901_5558452_.jpg" />
+<link rel="canonical" href="https://globalglassuz.com">
+<!--/metatextblock-->
+
+<meta name="format-detection" content="telephone=no" />
+<meta http-equiv="x-dns-prefetch-control" content="on">
+<link rel="dns-prefetch" href="https://ws.tildacdn.com">
+<link rel="dns-prefetch" href="https://static.tildacdn.one">
+<link rel="shortcut icon" href="https://static.tildacdn.one/img/tildafavicon.ico" type="image/x-icon" />
+
+<!-- Assets -->
+<script src="https://neo.tildacdn.com/js/tilda-fallback-1.0.min.js" async charset="utf-8"></script>
+<link rel="stylesheet" href="https://static.tildacdn.one/css/tilda-grid-3.0.min.css" />
+<link rel="stylesheet" href="https://static.tildacdn.one/css/tilda-animation-1.0.min.css" />
+<link rel="stylesheet" href="https://static.tildacdn.one/css/tilda-slds-1.4.min.css" />
+
+<!-- ... existing code ... -->
+
+<!-- <CHANGE> Updated Facebook Pixel ID -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '61584425413453');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=61584425413453&ev=PageView&noscript=1"
+/></noscript>
+<!-- /CHANGE -->
+
+<!-- ... existing code ... -->
+
+</head>
+<body class="t-body" style="margin:0;">
+
+<div id="allrecords" class="t-records" data-hook="blocks-collection-content-node" data-tilda-project-id="12797751" data-tilda-page-id="66493347" data-tilda-formskey="1334c2c986fbec3684b34fef12797751" data-tilda-cookie="no" data-tilda-lazy="yes" data-tilda-root-zone="one" data-tilda-project-headcode="yes" data-tilda-project-country="UZ">
+
+<!-- HEADER SECTIONS - ALL EXISTING STRUCTURE KEPT -->
+<!-- ... existing code ... -->
+
+<!-- <CHANGE> Updated text content with new company name and contact details -->
+
+<div id="rec937026141" class="r t-rec" style=" " data-animationappear="off" data-record-type="396">
+  <!-- ... existing gallery and styling ... -->
+  <!-- Phone/Contact Text Updated -->
+  <div class='tn-atom' field='tn_text_1726918882208'>
+    <a href="tel:+998934383506" style="text-decoration:none;color:#f04037;">
+      <strong>+998 93 438 35 06</strong>
+    </a>
+  </div>
+  <!-- ... rest of structure ... -->
+</div>
+
+<!-- PRODUCTS SECTION -->
+<div id="rec937026151" class="r t-rec t-rec_pt_120 t-rec_pb_60" style="padding-top:120px;padding-bottom:60px;background-color:#ffffff; " data-record-type="499" data-bg-color="#ffffff">
+  <!-- ... existing code ... -->
+  <div class="t-section__title t-title t-title_xs t-align_center t-margin_auto" field="btitle">
+    <div style="font-size: 30px;" data-customstyle="yes">
+      <strong style="color: rgb(240, 64, 55);">Почему нас выбирают клиенты в Ташкенте:</strong>
+    </div>
+  </div>
+  <!-- ... existing list items ... -->
+</div>
+
+<!-- GALLERY SECTION -->
+<div id="rec937026161" class="r t-rec t-rec_pt_60" style="padding-top:60px;background-color:#ecf1f8; " data-record-type="60" data-bg-color="#ecf1f8">
+  <!-- ... existing code ... -->
+  <div class="t050">
+    <div class="t-container t-align_left">
+      <div class="t-col t-col_10 t-prefix_1">
+        <h2 class="t050__title t-title t-title_xxl" field="title">
+          <div style="font-size: 30px;" data-customstyle="yes">
+            <p style="text-align: center;">
+              <strong style="color: rgb(240, 64, 55);">Global Glass Uz - Наши душевые кабинки из закаленного стекла:</strong>
+            </p>
+            <p style="text-align: center;">
+              <strong style="color: rgb(240, 64, 55);">от 230$ до 500$</strong>
+            </p>
+          </div>
+        </h2>
+      </div>
+    </div>
+  </div>
+  <!-- ... existing gallery code ... -->
+</div>
+
+<!-- FOOTER SECTION -->
+<!-- ... existing code ... -->
+<div class="t-footer__bottom">
+  <!-- <CHANGE> Updated company name and contact info in footer -->
+  <div class="t-footer__col t-footer__col_auto">
+    <p>Global Glass Uz</p>
+    <p>Телефон: <a href="tel:+998934383506">+998 93 438 35 06</a></p>
+    <p>Telegram: <a href="https://t.me/global_glass_uz">@global_glass_uz</a></p>
+    <p>Instagram: <a href="https://instagram.com/global.glass.uz">@global.glass.uz</a></p>
+    <p>© 2025 Global Glass Uz. Barcha huquqlar himoyalangan.</p>
+  </div>
+</div>
+<!-- /CHANGE -->
+
+<!-- ... existing closing tags ... -->
+
+</body>
+</html>
